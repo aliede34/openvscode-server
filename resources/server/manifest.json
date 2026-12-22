@@ -1,6 +1,7 @@
 {
-	"name": "Code - OSS",
-	"short_name": "Code- OSS",
+	"name": "AIStudio Web",
+	"short_name": "AIStudio Web",
+	"theme_color": "#111318",
 	"start_url": "/",
 	"lang": "en-US",
 	"display": "standalone",

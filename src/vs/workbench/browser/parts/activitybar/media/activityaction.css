@@ -50,7 +50,11 @@
 	height: var(--activity-bar-action-height, 48px);
 	margin-right: 0;
 	box-sizing: border-box;
+	transition: color 0.15s ease, background-color 0.15s ease;
+}
 
+.monaco-workbench .activitybar > .content :not(.monaco-menu) > .monaco-action-bar .action-item:hover .action-label {
+	background-color: rgba(99, 102, 241, 0.08);
 }
 
 .monaco-workbench .activitybar > .content :not(.monaco-menu) > .monaco-action-bar .action-label:not(.codicon) {
@@ -84,7 +88,9 @@
 	top: 0;
 	height: 100%;
 	width: 0;
-	border-left: 2px solid;
+	border-left: 3px solid #6366F1;
+	border-radius: 0 3px 3px 0;
+	transition: opacity 0.15s ease;
 }
 
 .monaco-workbench.hc-black .activitybar > .content :not(.monaco-menu) > .monaco-action-bar .action-item.checked .active-item-indicator:before,

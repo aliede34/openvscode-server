@@ -45,3 +45,13 @@
 .monaco-workbench .part.editor > .content .editor-group-container > .title.tabs .monaco-icon-label::after {
 	margin-right: 0; /* by default the icon label has a padding right and this isn't wanted when not showing tabs and not showing breadcrumbs */
 }
+
+/* Modern sleek tab transitions and active indicator */
+.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab {
+	transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab.active {
+	box-shadow: inset 0 -2px 0 0 var(--vscode-tab-activeBorder, #6366F1);
+}
+

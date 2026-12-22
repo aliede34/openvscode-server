@@ -9,15 +9,16 @@
 	z-index: 2550;
 	left: 50%;
 	-webkit-app-region: no-drag;
-	border-radius: 8px;
+	border-radius: 10px;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.36);
 }
 
 .quick-input-titlebar {
 	cursor: grab;
 	display: flex;
 	align-items: center;
-	border-top-right-radius: 5px;
-	border-top-left-radius: 5px;
+	border-top-right-radius: 10px;
+	border-top-left-radius: 10px;
 }
 
 .quick-input-widget.no-drag .quick-input-titlebar,
@@ -128,6 +129,13 @@
 
 .quick-input-box {
 	flex-grow: 1;
+}
+
+.quick-input-box .monaco-inputbox:focus-within,
+.quick-input-box .monaco-inputbox.synthetic-focus {
+	outline: 1px solid rgba(99, 102, 241, 0.65);
+	box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+	border-radius: 6px;
 }
 
 .quick-input-widget.show-checkboxes .quick-input-box,
